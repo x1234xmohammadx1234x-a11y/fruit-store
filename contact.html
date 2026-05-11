@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruit Store | Contact</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <img src="https://cdn-icons-png.flaticon.com/512/2907/2907956.png" alt="logo" width="50">
+        <h1>Fresh Fruit Store</h1>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav_menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="product.html">Products</a>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="main">
+        <h2>Contact Me</h2>
+        <hr>
+        
+        <form id="contactForm">
+            <label>Name:</label>
+            <input type="text" name="name" id="name"><br><br>
+            
+            <label>Email:</label>
+            <input type="email" name="email" id="email"><br><br>
+            
+            <label>Gender:</label>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female<br><br>
+            
+            <label>Hobbies:</label>
+            <input type="checkbox"> Reading
+            <input type="checkbox"> Football
+            <input type="checkbox"> Swimming<br><br>
+            
+            <label>Nationality:</label>
+            <select>
+                <option>Saudi</option>
+                <option>Jordanian</option>
+                <option>Egyptian</option>
+            </select><br><br>
+            
+            <label>Message:</label><br>
+            <textarea rows="5" cols="30"></textarea><br><br>
+            
+            <button type="submit">Send Message</button>
+        </form>
+        
+        <div id="formMsg"></div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>Student Name: Mohammad Ayham</p>
+        <p>Student ID: 202410222</p>
+        <p>Email: 202410222@al-yamamah.edu.sa</p>
+    </div>
+
+    <script src="myjs.js"></script>
+</body>
+</html>
